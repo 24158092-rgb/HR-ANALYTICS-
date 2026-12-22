@@ -1,0 +1,53 @@
+Variable,Meaning,Levels
+Age,Age of the employee,NaN
+Attrition,Whether the employee left in the previous year,NaN
+BusinessTravel,How frequently the employees travelled for business,NaN
+Department,Department in company,NaN
+DistanceFromHome,Distance from home in kms,NaN
+Education,Education Level,1 'Below College'
+NaN,NaN,2 'College'
+NaN,NaN,3 'Bachelor'
+NaN,NaN,4 'Master'
+NaN,NaN,5 'Doctor'
+EducationField,Field of education,NaN
+EmployeeCount,Employee count,NaN
+EmployeeNumber,Employee number/id,NaN
+EnvironmentSatisfaction,Work Environment Satisfaction Level,1 'Low'
+NaN,NaN,2 'Medium'
+NaN,NaN,3 'High'
+NaN,NaN,4 'Very High'
+Gender,Gender of employee,NaN
+JobInvolvement,Job Involvement Level,1 'Low'
+NaN,NaN,2 'Medium'
+NaN,NaN,3 'High'
+NaN,NaN,4 'Very High'
+JobLevel,Level of job,NaN
+JobRole,Job role of employee,NaN
+JobSatisfaction,Job Satisfaction Level,1 'Low'
+NaN,NaN,2 'Medium'
+NaN,NaN,3 'High'
+NaN,NaN,4 'Very High'
+MaritalStatus,Marital status of employee,NaN
+MonthlyIncome,Monthly income of employee,NaN
+NumCompaniesWorked,Number of companies worked at,NaN
+Over18,Whether employee is over 18,NaN
+PercentSalaryHike,Percent salary hike,NaN
+PerformanceRating,Performance Rating,1 'Low'
+NaN,NaN,2 'Good'
+NaN,NaN,3 'Excellent'
+NaN,NaN,4 'Outstanding'
+RelationshipSatisfaction,Relationship Satisfaction Level,1 'Low'
+NaN,NaN,2 'Medium'
+NaN,NaN,3 'High'
+NaN,NaN,4 'Very High'
+StandardHours,Standard working hours,NaN
+StockOptionLevel,Stock option level,NaN
+TotalWorkingYears,Total years worked,NaN
+TrainingTimesLastYear,Number of training sessions last year,NaN
+WorkLifeBalance,Work life balance level,1 'Bad'
+NaN,NaN,2 'Good'
+NaN,NaN,3 'Better'
+NaN,NaN,4 'Best'
+YearsAtCompany,Years at current company,NaN
+YearsSinceLastPromotion,Years since last promotion,NaN
+YearsWithCurrManager,Years with current manager,NaN
